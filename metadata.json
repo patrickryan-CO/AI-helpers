@@ -1,0 +1,7 @@
+{
+  "name": "AI Sherpa",
+  "description": "A gamified guide to mastering Gemini and NotebookLM, featuring interactive lessons, a smart chatbot, and real-time voice practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
